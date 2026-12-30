@@ -29,7 +29,7 @@ useEffect(() => {
                 <h1 className={styles.sectionTitle}>{title}</h1>
                 <Button  className={styles.collapseButton} 
                 onClick={()=> setIsOpen(!isOpen)} >
-                    {isOpen? "Collapse" : "Show All"}
+                    {isOpen? "Collapse" : "Show all"}
                     </Button>
             </div>
 
