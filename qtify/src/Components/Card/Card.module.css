@@ -1,0 +1,77 @@
+
+.card {
+  width: 159px;
+  height: 205px;
+  overflow: hidden;
+  border-radius: 10px;
+  background-color: transparent;
+  box-shadow: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.cardImage {
+  width: 159px;
+  height: 170px;
+  min-height: 170px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+.cardContent {
+  height: 62px;
+  min-height: 62px;
+  padding: 0 !important;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: linear-gradient(
+    to bottom,
+    white 0px,
+    white 35px,
+    transparent 35px
+  );
+}
+
+
+.followChip {
+  width: fit-content;
+  min-width: 71px;
+  max-width: calc(100% - 16px);
+  height: 23px !important;
+  min-height: 23px !important;
+  margin: 4px 8px 0 !important;
+  padding: 4px 8px !important;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  background-color: #121212 !important;
+  color: #ffffff !important;
+  border-radius: 10px !important;
+  flex-shrink: 0;
+}
+
+.followChip .MuiChip-label {
+  padding: 0 !important;
+  font-family: "Poppins", sans-serif !important;
+  font-size: 10px !important;
+  font-weight: 400 !important;
+  line-height: 15px;
+  white-space: nowrap;
+  overflow: visible;
+}
+
+
+.cardTitle {
+  width: 100%;
+  margin-top: 6px;
+  padding: 0;
+  color: #ffffff;
+  font-family: "Poppins", sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  line-height: 21px;
+  text-align: left;
+}
