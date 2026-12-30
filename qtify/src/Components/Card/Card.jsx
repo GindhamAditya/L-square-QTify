@@ -8,7 +8,10 @@ import {
   CardMedia
 } from "@mui/material";
 
-function Card({ image, follows, title }) {
+function Card({ image, follows, likes, title, type = "album" }) {
+  const count = type === "song" ? likes : follows;
+  const countLabel = type === "song" ? "Likes" : "Follows";
+
   return (
     <div className={styles.cardWrapper}>
       <MuiCard className={styles.card}>
@@ -22,7 +25,7 @@ function Card({ image, follows, title }) {
         <CardContent className={styles.cardContent}>
           <Chip
             className={styles.followChip}
-            label={`${follows} Follows`}
+            label={`${count} ${countLabel}`}
           />
         </CardContent>
       </MuiCard>

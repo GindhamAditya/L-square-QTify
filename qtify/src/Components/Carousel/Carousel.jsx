@@ -8,7 +8,7 @@ import LeftNavigation from "../LeftNavigation/LeftNavigation.jsx";
 import RightNavigation from "../RightNavigation/RightNavigation.jsx";
 import styles from "./Carousel.module.css";
 
-function Carousel({ albums }) {
+function Carousel({ albums, type = "album" }) {
   const swiperRef = useRef(null);
 
   return (
@@ -37,9 +37,12 @@ function Carousel({ albums }) {
         {albums.map((album) => (
           <SwiperSlide key={album.id}>
             <Card
+              key={album.id}
               image={album.image}
               follows={album.follows}
-              title={album.title}
+                likes={album.likes}
+             title={album.title}
+             type={type}
             />
           </SwiperSlide>
         ))}
