@@ -6,7 +6,7 @@ import Card from "../Card/Card.jsx";
 import Carousel from "../Carousel/Carousel.jsx";
 
 function Section({title, endpoint}){
-    const[isOpen, setIsOpen] = useState(true);
+    const[isOpen, setIsOpen] = useState(false);
 
     const [albums, setAlbums] = useState([]);
 useEffect(() => {
